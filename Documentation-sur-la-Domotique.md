@@ -15,4 +15,7 @@ La domotique vise à apporter des solutions techniques pour répondre à des bes
 3. Communication
   *  
 
+## Les bienfaits de la domotique
+Confort, économie d'énergie et donc d'argent, de temps, etc 
+
 
