@@ -23,7 +23,10 @@ En tant qu'utilisateur, je souhaite pouvoir contrôler mes différents appareils
 ## US4: Dynamic device
 En tant qu'utilisateur, je souhaite automatiser le comportement des mes appareils connectés selon des paramètres donnés (tels que par exemple l'heure, la température,...).
 
-## US5: 
-En tant qu'utilisateur, 
+## US5: Device security
+En tant qu'utilisateur, je souhaite que les données de mes appareils soient sécurisés afin que celles-ci restent personnelles.
+
+## US6: Report backup
+En tant qu'utilisateur, je souhaite garder des sauvegarde de rapports quotidiens contenant les diverses informations de mes appareils à une date donnée afin de pouvoir constater d'éventuels changement.
 
 
