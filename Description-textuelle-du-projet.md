@@ -13,13 +13,28 @@ Ici l'idée serait donc d'y apporter des fonctionnalités innovantes et différe
 
 ## Les fonctionnalités recherchées
 
+1. Pouvoir contrôler à distance les appareils connectés à la box via une application web.
+
+2. Récupérer les informations relatives aux appareils allumés à l'aide de différents types de capteurs (thermique, luminosité,..)
+
+3. Afficher ces informations sous forme d'un « Dashboard » sur l'application web pour pouvoir surveiller la consommation.
+
+4. Effectuer des sauvegardes de ces rapports pour constater d'éventuels changements par rapport à une date donnée.
+
+5. Sécurisation de des données de consommation personnelles.
+
+6. Pouvoir automatiser le comportement des appareils selon des paramètre données. (température, luminosité,..)
+
+7. Possibilité d'utiliser un Mode d'économie d'énergie pour minimiser la consommation.
+
+
 ## Les technologies intégrées
 
 ## Les contraintes possibles
 
 - Nécessité de posséder un microcontrôleur comme par exemple le « Raspberry pi » qui est un ordinateur de taille réduite contenant des composants tels qu'un port USB, des sorties audio et vidéo, une sortie HDMI, des emplacements de stockage et bien plus encore. C'est donc un outil puissant permettant de pouvoir réaliser la plupart des fonctionnalités de ce projet.
 
-- Mise en place d'un réseau local.
+- Pouvoir utiliser un réseau local existant.
 
 - Nécessité de posséder un écran pour accéder à l'application web.
 
