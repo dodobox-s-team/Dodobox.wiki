@@ -17,4 +17,12 @@ Ici l'idée serait donc d'y apporter des fonctionnalités innovantes et différe
 
 ## Les contraintes possibles
 
+- Nécessité de posséder un microcontrôleur comme par exemple le « Raspberry pi » qui est un ordinateur de taille réduite contenant des composants tels qu'un port USB, des sorties audio et vidéo, une sortie HDMI, des emplacements de stockage et bien plus encore. C'est donc un outil puissant permettant de pouvoir réaliser la plupart des fonctionnalités de ce projet.
+
+- Mise en place d'un réseau local.
+
+- Nécessité de posséder un écran pour accéder à l'application web.
+
 ## Les solutions existantes sur le marché et nos différences
+
+- « Home Assistant », openHAB, Domoticz et Jeedom.
