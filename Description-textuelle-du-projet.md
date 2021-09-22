@@ -1,13 +1,9 @@
 # Description textuelle du projet
 
-## Description du projet
+## Description du projet (Les objectifs et la valeur ajoutée du projet)
 
 L'objectif de ce projet d'intégration est de créer un dispositif permettant de pouvoir centraliser et contrôler différents appareils d'une maison ou autre type de bâtiment. Ce type de dispositif porte le nom de box domotique et il existe déjà actuellement certaines applications 
-telle que par exemple le logiciel « Home Assistant ».
-
-Ici l'idée serait donc d'y apporter des fonctionnalités innovantes et différentes en ayant un impact plus écologique sur l'environnement et de pouvoir contrôler ces appareils via une application web.
-
-## Les objectifs et la valeur ajoutée du projet
+telle que par exemple le logiciel « Home Assistant ». Ici l'idée serait donc d'y apporter des fonctionnalités innovantes et différentes en ayant un impact plus écologique sur l'environnement et de pouvoir contrôler ces appareils via une application web.
 
 ## Le client et les utilisateurs cibles
 
@@ -28,7 +24,29 @@ Ici l'idée serait donc d'y apporter des fonctionnalités innovantes et différe
 7. Possibilité d'utiliser un Mode d'économie d'énergie pour minimiser la consommation.
 
 
-## Les technologies intégrées
+## Les technologies intégrées possibles
+
+- Wi-Fi
+
+Le Wi-Fi permet un échange rapide de grandes quantités de données mais malheureusement celui-ci consomment énormément d'énergie, c'est pourquoi il n'est pas préférable de l'utiliser dans le cadre de notre projet.
+ 
+- Bluetooth
+
+Le bluetooth est reconnu pour être facilement configurable et compatible avec un grand nombre d'appareils mais celui-ci ne peut maintenir un système complet de domotique car celui-ci est limité en portée et surtout car il ne permet pas les communications et interactions entre appareils.
+
+- Z-WAVE
+
+Protocole de communication radio de faible puissance qui permet aux appareils de communiquer entre eux s'ils sont compatibles. Cette solution permet un échange d'information sécurisée.
+
+- Zigbee
+
+Similaire à Z-wave, zigbee est également un protocole radio de faible puissance qui permet un plus grand nombre d'échange de données mais qui est plus limité en terme de portée. 
+
+- L’ENOCEAN 
+
+Enocean consomme peu d'énergie et fournit un module qui ne nécessite pas de piles et n'est donc pas énergivore
+
+Zigbee, Z-WAVE et ENOCEAN sont intéressants dans notre projet car ils sont dédiés à la domotiques et consomment peu d'énergie. Ils présentent tous des avantages et des inconvénients.
 
 ## Les contraintes possibles
 
@@ -36,8 +54,15 @@ Ici l'idée serait donc d'y apporter des fonctionnalités innovantes et différe
 
 - Pouvoir utiliser un réseau local existant.
 
-- Nécessité de posséder un écran pour accéder à l'application web.
+- Nécessité de posséder un ordinateur.
 
 ## Les solutions existantes sur le marché et nos différences
 
 - « Home Assistant », openHAB, Domoticz et Jeedom.
+
+
+## Source : 
+
+- https://www.frandroid.com/produits-android/maison-connectee/821399_domotique-tout-comprendre-aux-protocoles-pour-la-maison-connectee
+
+- https://projetsdiy.fr/bien-debuter-domotique-materiels-serveur-protocoles-choisir/
