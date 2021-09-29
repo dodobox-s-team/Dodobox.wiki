@@ -1,5 +1,5 @@
 1. <a href="Liens">Liens</a>
-2. <a href="Projet">Projet</a>
+2. <a href="https://github.com/mwath/Integration/wiki/Description-textuelle-du-projet">Projet</a>
 3. <a href="Client">Client</a>
 4. <a href="Backlog">Backlog</a>
 5. <a href="Intégration">Intégration</a>
