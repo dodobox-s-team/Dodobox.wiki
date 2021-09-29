@@ -37,21 +37,41 @@ En tant qu'utilisateur, je souhaite pouvoir accéder aux informations de mes app
 
 ### 2. Explication textuelle
 
+Cette fonctionnalité permet à l'utilisateur de pouvoir configurer un appareil spécifique et de définir son fonctionnement selon ses besoins. Il peut donc par exemple définir une limite de puissance énergétique, modifier le nom de l'appareil, lui attribuer une couleur pour le distinguer des autres appareils disponibles,...
+
 ### 3. Prérequis
+
+- L'utilisateur doit être authentifié.
+
+- La liaison entre le frontend et backend doit être effectuée.
+
+- Création de l'API Rest permettant de modifier les informations dans la base de données.
+
+- Communication entre la box domotique et le site internet pour permettre de transférer les changements effectués sur l'appareil.
 
 ### 4. Emplacement
 
+Le widget sera présent et "attaché" au bloc représentant l'appareil dans la liste des appareils reconnus. Celui-ci sera représenté par un bouton sous forme d'engrenage pour représenter les paramètres.
+
 ### 5. Maquette
+
+(à venir)
 
 ### 6. Formulaire à remplir
 
+Des champs de saisies seront disposés les un après les autres afin de permettre de modifier un paramètre donné. Ces formulaires pourront accepter seulement certains types de données (chaines de caractères, nombres, booléen,...)
+
 ### 7. API utilisé pour mettre en place la US
+
+L'API REST nous fournira la possibilité d'effectuer des requêtes HTTP avec la méthode « PUT » ce qui permettra de modifier les données existantes relatives à l'appareil sur la base de données.
 
 ### 8. Particularités techniques
 
 ### 9. Cas de réussite
+En cas de réussite, un message de couleur verte s'affiche pour indiquer que le changement a bien été effectué pour l'appareil X.
 
 ### 10. Cas d'échec
+En cas d'échec, un message de couleur rouge s'affiche pour indiquer quel paramètre n'a pas pu être modifié et la raison (par exemple si un formulaire ne peut seulement accepter des chaines de caractères, le message indiquera que la saisie du champ X est invalide car il n'accepte seulement les valeurs textuelles.) 
 
 ## US1.4: Dashboard de contrôle
 
