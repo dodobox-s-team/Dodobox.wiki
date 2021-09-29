@@ -7,7 +7,10 @@
    * ajouter une description et des maquettes
    * ajouter des critères d'acceptation
    * scinder en tâches techniques 
-- Demande de VPS
+- Choix VPS:
+   * Raspberry Pi 
+   * Abonnement
+      - OVH (3€/mois sans engagement)
 - Sécurisation VPS
 - Mise en place de Apache, MySQL
 - Préparation du support web 
