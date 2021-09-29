@@ -22,7 +22,7 @@ En tant qu'utilisateur, je souhaite pouvoir accéder aux informations de mes app
 ## US1.3: Page Configuration (US personnelle Sébastien Volont)
 
 - En tant qu’utilisateur authentifié
-- Je souhaite pouvoir (via une page) ajouter un widget qui me permettra la configuration (nom, consommation,..) de l'appareil sélectionné
+- Je souhaite pouvoir (via une page) ajouter un widget qui me permettra de modifier la configuration (nom, consommation,..) de l'appareil sélectionné
 - Afin de pouvoir adapter l'utilisation de l'appareil selon mes besoins.
 
 ### 1. Technical Tasks
