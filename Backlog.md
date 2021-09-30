@@ -159,7 +159,7 @@ En tant qu'utilisateur, je souhaite que les données de mes appareils soient sé
 
 ## US2: e-thermometer
 
-En tant qu'utilisateur, je souhaite avoir accès en temps réel à le température d'un endroit dans ma maison afin de pouvoir surveiller ma consommation.
+En tant qu'utilisateur, je souhaite avoir accès en temps réel à le température d'un endroit dans ma maison.
 
 ### 1. Critères d'acceptation
 La User Story est terminée lorsque l'utilisateur, une fois loggé sur le support web, peut accéder à la température d'une pièce possédant un capteur
