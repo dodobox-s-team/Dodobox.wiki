@@ -87,9 +87,67 @@ En cas d'échec, un message de couleur rouge s'affiche pour indiquer quel param�
 
 - En tant qu'utilisateur authentifié, je souhaite pouvoir voir la consommation énergétique de tous mes appareils sur un graphe, voir le nombre d'appareils allumés et éteints.
 
-## US1.5: on/off appareil
+## US1.5: on/off appareil (US personnelle Séverin Robert)
 
-- En tant qu’utilisateur authentifié, je souhaite pouvoir éteindre ou allumer un appareil à l’aide d’un bouton réversible afin de pouvoir changer l’état de l’appareil à distance.
+- En tant qu’utilisateur authentifié
+- Je souhaite pouvoir éteindre ou allumer un appareil à l’aide d’un bouton réversible sur un panneau de controle.
+- Afin de pouvoir changer l’état de l’appareil à distance.
+
+### 1. Technical Tasks
+
+- Mise en place de la page html.
+
+- Création de l'API REST pour permettre d'envoyer (requête PUT) une commande à la box.
+
+- Liaison du frontend avec la base de données.
+
+
+
+### 2. Critère d'acceptation
+
+- [ ] L'état du bouton est automatiquement synchroniser avec l'état de l'appareil.
+
+- [ ] Lorsqu'on clique sur le bouton qui permet de changer d'état de l'appareil, l'icône de couleur prend la couleur adéquate selon l'état (Rouge si l'état est passé à éteint et vert si il est passé à allumé.).
+
+- [ ] Le bouton est facilement visible pour un appareil donné.
+
+### 3. Explication textuelle
+
+Cette fonctionnalité permet à l'utilisateur de pouvoir voir les états des appareils qu'il possède et de pouvoir les changer d'état.
+
+### 4. Prérequis
+
+- L'utilisateur doit être authentifié.
+
+- La liaison entre le frontend et backend doit être effectuée.
+
+- Création de l'API REST permettant de modifier les informations dans la base de données à l'aide des appels HTTP avec la méthode PUT.
+
+- Communication entre la box domotique et le site internet pour permettre de transférer les changements effectués sur l'appareil.
+
+### 5. Emplacement
+
+La page est accéssible par le menu du site et se nomme "Gestion des états".
+
+### 6. Maquette
+
+(à venir)
+
+### 7. Boutons
+
+Chaque changement d'état se fait par un bouton spécifique qui est situé sur une "dalle" propre à l'appareil auquel il appartient. La page se présente donc comme un damier de dalles correspondent à chaque appareil.
+
+### 8. API utilisé pour mettre en place la US
+
+L'API REST nous fournira la possibilité d'effectuer des requêtes HTTP avec la méthode « PUT » ce qui permettra de modifier les données existantes relatives à l'appareil sur la base de données.
+
+### 9. Particularités techniques
+
+### 10. Cas de réussite
+En cas de réussite, une notification de couleur verte s'affiche en bas à droite de l'écran pour indiquer que le changement d'état a bien été effectué pour l'appareil X.
+
+### 11. Cas d'échec
+En cas d'échec, un notification de couleur verte s'affiche en bas à droite de l'écran pour indiquer que le changement d'état n'a pas pu se faire et la raison (connexion perdue avec la box/problème au niveau du module).
 
 ## US1.6: Détails des appareils
 
