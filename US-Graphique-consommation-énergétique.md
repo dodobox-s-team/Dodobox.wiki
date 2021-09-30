@@ -1,4 +1,4 @@
-En tant qu'utilisateur je souhaite pourvoir voir un graphique de la consommation énergétique de l appareil afin de surveiller ma consommation.
+En tant qu'utilisateur authentifié je souhaite pourvoir voir un graphique de la consommation énergétique de l appareil afin de surveiller ma consommation.
 
 # Description:
 Un graphique qui affiche la consommation en temps réel de l appareils et sur les semaine passée.
