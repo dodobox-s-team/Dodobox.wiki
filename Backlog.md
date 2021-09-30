@@ -100,10 +100,29 @@ En tant qu'utilisateur, je souhaite que les données de mes appareils soient sé
 
 
 ## US2: e-thermometer
-En tant qu'utilisateur, je souhaite avoir accès en temps réel à le température de ma maison afin de pouvoir surveiller ma consommation.
+
+En tant qu'utilisateur, je souhaite avoir accès en temps réel à le température d'un endroit dans ma maison afin de pouvoir surveiller ma consommation.
+
+### 1. Critères d'acceptation
+La User Story est terminée lorsque l'utilisateur, une fois loggé sur le support web, peut accéder à la température d'une pièce possédant un capteur
+Cas de réussite: Si l'utilisateur parvient à consulter la température
+Cas d'échec: La température est erroné ou n'apparit pas.
+
+### 2. Explication textuelle
+L'objectif de cette fonctionnalité est de pouvoir informer l'utilisateur via le support web de la temperature d'un lieu ou se situe un capteur de température
+
+### 3. Prérequis
+Avant de pouvoir réaliser cette User Story, il faut avoir préalablement fait une interface de connexion.
+
+### 4. Emplacement
+Un widget une fois que l'utilisateur est connecté sur son dashboard.
+
+### 5. Capture d'écran
+![US2 maquette](https://i.imgur.com/zWFQglI.png)
 
 ### Technical Task 1: Configuration du capteur de température
-### Technical Task 2: Récupération des données et affichages des données sur le site
+### Technical Task 2: Récupération des données du capteur sur la domobox
+### Technical Task 3: Affichage des données sur le support
 
 
 ## US3: Mode d'économie d'énergie
