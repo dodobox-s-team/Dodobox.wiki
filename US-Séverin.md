@@ -2,7 +2,7 @@
 
 - En tant qu'utilisateur authentifié, 
 - Je souhaite avoir un visuel général de tous les appareils que je possède
-- Afin de pouvoir surveiller facilement leurs états générals.
+- Afin de pouvoir surveiller facilement leurs états généraux.
 
 ### 1. Technical Tasks
 
