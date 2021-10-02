@@ -156,7 +156,7 @@ En cas d'échec, un notification de couleur verte s'affiche en bas à droite de 
 ## US1.7: La sécurité des appareils
 En tant qu'utilisateur, je souhaite que les données de mes appareils soient sécurisés afin que celles-ci restent personnelles.
 
-## [US1.8: Graphique consommation energétique](UserStory/US-Graphique-consommation-%C3%A9nerg%C3%A9tique)
+## [US1.8: Graphique consommation energétique](US-Graphique-consommation-%C3%A9nerg%C3%A9tique)
 ## US2: e-thermometer
 
 En tant qu'utilisateur, je souhaite avoir accès en temps réel à le température d'un endroit dans ma maison.
