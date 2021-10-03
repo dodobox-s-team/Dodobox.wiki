@@ -15,6 +15,9 @@ L'objectif de cette US est de mettre en place des graphique pour surveiller sa c
 # Prérequis:
 L'utilisateur doit être identifier.
 La page détail des appareils doit être accessible.
+
+# Maquette
+
 Récupérer les information de la consommation énergétique de l appareil en question.
 Liaison avec la base de donnée pour pouvoir les stocker dedans.
 
