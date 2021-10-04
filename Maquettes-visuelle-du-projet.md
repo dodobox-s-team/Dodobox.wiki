@@ -1,1 +1,0 @@
-<a href="https://zupimages.net/viewer.php?id=21/38/1lvw.png"><img src="https://zupimages.net/up/21/38/1lvw.png" alt="schéma box domotique" /></a>
