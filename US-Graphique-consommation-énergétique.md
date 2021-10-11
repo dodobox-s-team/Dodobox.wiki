@@ -17,7 +17,7 @@ L'utilisateur doit être identifier.
 La page détail des appareils doit être accessible.
 
 # Maquette
-
+![](https://github.com/mwath/Integration/wiki/images/Capture d’écran 2021-10-11 220425.jpg)
 Récupérer les information de la consommation énergétique de l appareil en question.
 Liaison avec la base de donnée pour pouvoir les stocker dedans.
 
