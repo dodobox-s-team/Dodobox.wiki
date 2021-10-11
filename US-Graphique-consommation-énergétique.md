@@ -9,6 +9,11 @@ Un graphique qui affiche la consommation en temps réel de l appareils et sur le
 * Pouvoir voir la consommation en temps réel de l'appareil
 * Pouvoir voir la consommation de l'appareil de manière hebdomadaire
 
+# Technical Task
+* Crée la route pour obtenir les donnée
+* Construire le graphique sur base des données
+* le graphique peut afficher les données de la semaine du mois.
+
 # Objectif:
 L'objectif de cette US est de mettre en place des graphique pour surveiller sa consommation énergétique
 
