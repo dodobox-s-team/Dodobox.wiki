@@ -17,4 +17,5 @@ de l'appareil, le type de l'appareil, ...
 Avant de pouvoir mettre en place cette User Story il faudra avant cela pouvoir permettre à l'utilisateur de pouvoir s'identifier,
 Ensuite d'avoir une base de données qui contiendra toute les informations pour détailler le produit.
 5. Maquette
-![maquette]()
+
+![maquette](https://github.com/mwath/Integration/blob/main/image/maquette.PNG)
