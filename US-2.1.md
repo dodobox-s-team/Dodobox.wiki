@@ -1,4 +1,4 @@
-US1.6: Détails des appareils
+US2.1: Détails des appareils
 - En tant qu’utilisateur authentifié, je souhaite pouvoir accéder à une page reprenant les informations détaillées d’un appareil donné (consommation, caractéristiques,…) en cliquant sur celui-ci sur la page d’observation.
 1. Critère d'acceptation
 La User Story sera terminé à partir du moment ou l'utilisateur pourra ce connecter sur le site web et pouvoir voir le détail des produits.
