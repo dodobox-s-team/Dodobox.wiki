@@ -12,7 +12,6 @@ de l'appareil, le type de l'appareil, ...
    > - le type de l'appareil
    > - ip de l'appareil
    > - Si cette appareil est allumé ou non
-   > - Une icône représentent l'appareil
 4. Prérequis
 Avant de pouvoir mettre en place cette User Story il faudra avant cela pouvoir permettre à l'utilisateur de pouvoir s'identifier,
 Ensuite d'avoir une base de données qui contiendra toute les informations pour détailler le produit.
