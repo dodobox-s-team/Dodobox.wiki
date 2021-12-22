@@ -12,9 +12,12 @@ de l'appareil, le type de l'appareil, ...
    > - le type de l'appareil
    > - ip de l'appareil
    > - Si cette appareil est allumé ou non
+   > - Voir le graphique de la consomation 
 4. Prérequis
 Avant de pouvoir mettre en place cette User Story il faudra avant cela pouvoir permettre à l'utilisateur de pouvoir s'identifier,
 Ensuite d'avoir une base de données qui contiendra toute les informations pour détailler le produit.
 5. Maquette
 
 ![maquette](https://github.com/mwath/Integration/blob/main/image/maquette.PNG)
+6. Erreur Possible
+Si l'object n'existe cela amène sur une page ou les champs sont vides
